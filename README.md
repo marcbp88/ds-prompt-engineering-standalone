@@ -63,7 +63,7 @@ Work through these two Jupyter notebooks sequentially:
 
 ### Prerequisites
 
-- Python 3.11.3 installed (via pyenv)
+- Python 3.12.7 installed (via pyenv)
 - Free Groq API key from [Groq Console](https://console.groq.com/playground)
 - Basic understanding of Python and Jupyter notebooks
 
@@ -85,7 +85,7 @@ GROQ_API_KEY=<your groq api key>
 
 **macOS:**
 ```bash
-pyenv local 3.11.3
+pyenv local 3.12.7
 python -m venv .venv
 source .venv/bin/activate
 pip install --upgrade pip
@@ -94,7 +94,7 @@ pip install -r requirements.txt
 
 **Windows (PowerShell):**
 ```powershell
-pyenv local 3.11.3
+pyenv local 3.12.7
 python -m venv .venv
 .venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip
@@ -103,7 +103,7 @@ pip install -r requirements.txt
 
 **Windows (Git Bash):**
 ```bash
-pyenv local 3.11.3
+pyenv local 3.12.7
 python -m venv .venv
 source .venv/Scripts/activate
 python -m pip install --upgrade pip
